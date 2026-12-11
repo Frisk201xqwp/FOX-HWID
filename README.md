@@ -1,2 +1,2 @@
 # FOX-HWID
-You know what? This is where FOX Client users' HWIDs are stored.
+这个无意义
